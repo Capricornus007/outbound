@@ -22,11 +22,11 @@ require (
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
 	gitlab.com/yawning/chacha20.git v0.0.0-20230427033715-7877545b1b37
-	golang.org/x/crypto v0.59.1-0.20261123192653-4dc4fb521066
+	golang.org/x/crypto v0.59.1-0.20261202032733-168022f7de66
 	golang.org/x/exp v0.0.0-20261201173642-769317750722
-	golang.org/x/net v0.63.1-0.20261119175338-fd4c9ad54137
+	golang.org/x/net v0.63.1-0.20261130221642-b0d03812f6bf
 	golang.org/x/sync v0.25.0
-	golang.org/x/sys v0.50.1-0.20261120131340-d4690d67735d
+	golang.org/x/sys v0.50.1-0.20261201002438-50dfd8150d11
 	google.golang.org/grpc v1.85.0
 	google.golang.org/protobuf v1.36.12
 	lukechampine.com/blake3 v1.5.3
