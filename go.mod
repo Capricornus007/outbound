@@ -63,7 +63,10 @@ require (
 	go.uber.org/mock v0.6.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/mod v0.43.1-0.20261112161916-2b553c8b61bf // indirect
+	golang.org/x/oauth2 v0.38.0 // indirect
+	golang.org/x/telemetry v0.0.0-20261201230855-18e914746031 // indirect
 	golang.org/x/text v0.44.1-0.20261117190556-9e7a977af666 // indirect
+	golang.org/x/time v0.16.0 // indirect
 	golang.org/x/tools v0.53.1-0.20261126161324-9b1bd87ef490 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20261201194521-28d205f37f71 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261201194521-28d205f37f71 // indirect
