@@ -23,13 +23,13 @@ require (
 	github.com/stretchr/testify v1.12.1
 	gitlab.com/yawning/chacha20.git v0.0.0-20230427033715-7877545b1b37
 	golang.org/x/crypto v0.59.1-0.20261123192653-4dc4fb521066
-	golang.org/x/exp v0.0.0-20261124000051-d6646c509b6d
+	golang.org/x/exp v0.0.0-20261201173642-769317750722
 	golang.org/x/net v0.63.1-0.20261119175338-fd4c9ad54137
 	golang.org/x/sync v0.25.0
 	golang.org/x/sys v0.50.1-0.20261120131340-d4690d67735d
-	google.golang.org/grpc v1.84.0
+	google.golang.org/grpc v1.85.0
 	google.golang.org/protobuf v1.36.12
-	lukechampine.com/blake3 v1.4.1
+	lukechampine.com/blake3 v1.5.3
 )
 
 require (
@@ -57,7 +57,7 @@ require (
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/mod v0.43.1-0.20261112161916-2b553c8b61bf // indirect
 	golang.org/x/text v0.44.1-0.20261117190556-9e7a977af666 // indirect
-	golang.org/x/tools v0.53.1-0.20261123215244-e10a8136e8de // indirect
+	golang.org/x/tools v0.53.1-0.20261126161324-9b1bd87ef490 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261019180522-ce908d29299b // indirect
 )
 
