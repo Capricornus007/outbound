@@ -65,7 +65,8 @@ require (
 	golang.org/x/mod v0.43.1-0.20261112161916-2b553c8b61bf // indirect
 	golang.org/x/text v0.44.1-0.20261117190556-9e7a977af666 // indirect
 	golang.org/x/tools v0.53.1-0.20261126161324-9b1bd87ef490 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261019180522-ce908d29299b // indirect
+	google.golang.org/genproto/googleapis/api v0.0.0-20261201194521-28d205f37f71 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261201194521-28d205f37f71 // indirect
 )
 
 replace github.com/olicesx/quic-go => github.com/olicesx/quic-go v0.0.0-20260910141758-62d80bbebb5b
